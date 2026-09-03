@@ -10,10 +10,23 @@ Firefox sur le F20 et ouvre Hiboutik.
 
 Procédure officielle Feitian :
 
-1. `Paramètres` > `À propos du téléphone` > appuyer 7 fois sur `Numéro de build`.
-2. `Paramètres` > `Système` > `Options pour les développeurs` > activer `Débogage USB`.
-3. Si un mot de passe est demandé pour entrer dans les Paramètres, c'est celui
-   de votre fournisseur du terminal (Feitian ou la banque). Sans lui, rien n'est possible.
+1. `Paramètres` > `À propos du téléphone` > appuyer 6 ou 7 fois de suite sur
+   `Numéro de build` jusqu'au message « Vous êtes maintenant développeur ».
+2. `Paramètres` > `Système` > `Avancé` > `Options pour les développeurs` >
+   activer `Débogage USB`.
+
+Si ça bloque :
+
+- **Mot de passe demandé pour entrer dans les Paramètres** : c'est celui du
+  fournisseur du terminal (Feitian, la banque ou le revendeur). Il faut le leur demander.
+- **Pas de `Numéro de build`, ou rien ne se passe en tapant dessus** : les
+  Paramètres sont bridés par le fournisseur. Passer par la clé USB (section
+  « Sans PC » ci-dessous), qui ne demande pas le débogage.
+- **`Débogage USB` grisé** : le terminal est géré à distance (plateforme
+  STORM de Feitian). Seul le fournisseur peut le débloquer. Clé USB aussi.
+- **Le PC ne voit rien une fois activé** : sur le F20, tirer la barre de
+  notifications, toucher « Chargement de cet appareil via USB » et choisir
+  « Transfert de fichiers ». Changer de câble si besoin.
 
 ## 2. Sur le PC : lancer le script
 
@@ -42,9 +55,13 @@ le pilote USB Android de Feitian fourni avec le terminal.
 ## Sans PC : installation par clé USB
 
 Le F20 accepte aussi un APK depuis une clé USB (adaptateur OTG) ou une carte SD :
-télécharger le fichier APK Firefox ci-dessous sur n'importe quel ordinateur,
-le copier sur la clé, brancher la clé au F20, ouvrir le gestionnaire de
-fichiers du F20 et toucher le fichier pour l'installer.
+télécharger le fichier APK Firefox ci-dessous sur n'importe quel ordinateur
+(ou depuis un téléphone), le copier sur la clé, brancher la clé au F20, ouvrir
+le gestionnaire de fichiers du F20 (ou `Paramètres` > `Stockage` > la clé) et
+toucher le fichier pour l'installer. Si le F20 refuse avec « installation
+d'applications inconnues », accepter la demande d'autorisation pour le
+gestionnaire de fichiers. Une fois Firefox installé, taper l'adresse Hiboutik
+et faire « Ajouter à l'écran d'accueil ». Aucun débogage USB nécessaire.
 
 - Firefox arm64 : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-arm64-v8a/fenix-155.0.multi.android-arm64-v8a.apk
 - Firefox armv7 (si le premier refuse de s'installer) : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-armeabi-v7a/fenix-155.0.multi.android-armeabi-v7a.apk
