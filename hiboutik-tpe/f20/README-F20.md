@@ -66,6 +66,33 @@ et faire « Ajouter à l'écran d'accueil ». Aucun débogage USB nécessaire.
 - Firefox arm64 : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-arm64-v8a/fenix-155.0.multi.android-arm64-v8a.apk
 - Firefox armv7 (si le premier refuse de s'installer) : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-armeabi-v7a/fenix-155.0.multi.android-armeabi-v7a.apk
 
+## Sans clé USB : câble en mode « transfert de fichiers » ou Bluetooth
+
+Aucune de ces deux méthodes ne demande le débogage USB.
+
+**Par le câble USB (PC)**
+
+1. Télécharger l'APK Firefox (lien ci-dessus) sur le PC.
+2. Brancher le F20 au PC. Sur le F20, tirer la barre de notifications,
+   toucher « Chargement de cet appareil via USB » et choisir
+   « Transfert de fichiers ».
+3. Sur le PC, le F20 apparaît dans l'Explorateur comme un téléphone.
+   Copier l'APK dans son dossier `Download`.
+4. Sur le F20 : `Paramètres` > `Stockage` > `Fichiers` (ou l'application
+   « Fichiers » / « Téléchargements ») > `Download` > toucher l'APK > Installer.
+   Accepter « installation d'applications inconnues » si demandé.
+
+**Par Bluetooth (depuis un téléphone Android)**
+
+1. Sur le téléphone, télécharger l'APK Firefox avec le lien ci-dessus
+   (il arrive dans `Téléchargements`).
+2. Sur le F20 : `Paramètres` > `Appareils connectés` > `Bluetooth` activé,
+   rester sur cet écran pour que le F20 soit visible. Appairer les deux appareils.
+3. Sur le téléphone : ouvrir `Fichiers` > `Téléchargements`, appui long sur
+   l'APK > `Partager` > `Bluetooth` > choisir le F20. Accepter la réception sur le F20.
+4. Sur le F20 : notification « Fichier reçu », ou `Paramètres` > `Stockage` >
+   `Fichiers` > dossier `Bluetooth` ou `Download` > toucher l'APK > Installer.
+
 ## À savoir
 
 - **Paiement CB** : Hiboutik dans le navigateur ne déclenche pas le paiement
