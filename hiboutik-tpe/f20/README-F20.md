@@ -1,0 +1,71 @@
+# Hiboutik sur le TPE Feitian F20
+
+Le F20 est un terminal Android (Android 10) sans Google Play. Pour avoir
+Hiboutik dessus, on installe un navigateur (Firefox, APK officiel Mozilla)
+par câble USB depuis un PC, puis on ouvre l'adresse de la caisse. Le script
+`installer-f20.bat` fait tout ça : il télécharge ADB et Firefox, installe
+Firefox sur le F20 et ouvre Hiboutik.
+
+## 1. Sur le F20 : activer le débogage USB (une seule fois)
+
+Procédure officielle Feitian :
+
+1. `Paramètres` > `À propos du téléphone` > appuyer 7 fois sur `Numéro de build`.
+2. `Paramètres` > `Système` > `Options pour les développeurs` > activer `Débogage USB`.
+3. Si un mot de passe est demandé pour entrer dans les Paramètres, c'est celui
+   de votre fournisseur du terminal (Feitian ou la banque). Sans lui, rien n'est possible.
+
+## 2. Sur le PC : lancer le script
+
+1. Ouvrir `installer-f20.bat` avec le Bloc-notes et remplacer `moncompte` par
+   le nom de votre compte Hiboutik (l'adresse `xxx.hiboutik.com`). Enregistrer.
+2. Brancher le F20 en USB sur le PC.
+3. Double-cliquer sur `installer-f20.bat`.
+4. Sur l'écran du F20, une fenêtre « Autoriser le débogage USB ? » apparaît :
+   cocher « Toujours autoriser », puis OK.
+5. Attendre le message `OK : Hiboutik est ouvert dans Firefox sur le F20`.
+
+Sur Linux ou Mac, même chose avec `installer-f20.sh` (adb doit être installé).
+
+Si Windows ne voit pas le F20 (le script attend indéfiniment) : essayer un
+autre câble USB (certains ne font que la charge), un autre port, ou installer
+le pilote USB Android de Feitian fourni avec le terminal.
+
+## 3. Sur le F20 : finir l'installation
+
+1. Dans Firefox, se connecter à Hiboutik avec vos identifiants.
+2. Menu Firefox (3 points en bas à droite) > `Ajouter à l'écran d'accueil`.
+   Une icône Hiboutik apparaît sur l'accueil du F20, en plein écran.
+3. Optionnel, pour ne pas ressaisir le mot de passe : dans Firefox,
+   `Paramètres` > `Connexions et mots de passe` > enregistrer.
+
+## Sans PC : installation par clé USB
+
+Le F20 accepte aussi un APK depuis une clé USB (adaptateur OTG) ou une carte SD :
+télécharger le fichier APK Firefox ci-dessous sur n'importe quel ordinateur,
+le copier sur la clé, brancher la clé au F20, ouvrir le gestionnaire de
+fichiers du F20 et toucher le fichier pour l'installer.
+
+- Firefox arm64 : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-arm64-v8a/fenix-155.0.multi.android-arm64-v8a.apk
+- Firefox armv7 (si le premier refuse de s'installer) : https://ftp.mozilla.org/pub/fenix/releases/155.0/android/fenix-155.0-android-armeabi-v7a/fenix-155.0.multi.android-armeabi-v7a.apk
+
+## À savoir
+
+- **Paiement CB** : Hiboutik dans le navigateur ne déclenche pas le paiement
+  sur le F20 lui-même. Vous encaissez la vente dans Hiboutik, puis vous tapez
+  le montant dans l'application de paiement bancaire du F20. Le lien
+  automatique caisse/TPE (protocole Concert) ne concerne que les terminaux
+  Ingenico/Verifone/Pax en réseau, voir `../pc/README.md`.
+- **Impression** : l'imprimante intégrée du F20 n'est pas pilotée par le
+  navigateur. Hiboutik propose une application Android d'impression (Himp,
+  APK sur https://www.hiboutik.com/fr/telechargements/) qui gère les
+  imprimantes Bluetooth ou réseau, pas garantie sur l'imprimante interne du F20.
+- **Signature / STORM** : en production, Feitian recommande de faire signer
+  l'APK ou de le déployer via leur plateforme STORM. L'installation ADB
+  fonctionne tant que le débogage USB est disponible sur votre terminal.
+
+## Sources
+
+- FAQ Feitian (débogage USB, adb install, clé OTG) : https://www.ftsafe.com/payment/faq/
+- Firefox pour Android, dépôt officiel Mozilla : https://ftp.mozilla.org/pub/fenix/releases/
+- ADB (platform-tools) officiel Google : https://dl.google.com/android/repository/platform-tools-latest-windows.zip
