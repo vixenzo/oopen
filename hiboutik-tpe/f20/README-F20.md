@@ -93,6 +93,28 @@ Aucune de ces deux méthodes ne demande le débogage USB.
 4. Sur le F20 : notification « Fichier reçu », ou `Paramètres` > `Stockage` >
    `Fichiers` > dossier `Bluetooth` ou `Download` > toucher l'APK > Installer.
 
+## Terminal « de production » : ce que dit Feitian
+
+La FAQ officielle Feitian distingue deux cas :
+
+- **Terminal de développement** (échantillon) : débogage USB activable,
+  `adb install` ou clé OTG fonctionnent.
+- **Terminal de production** (livré par une banque ou un prestataire de
+  paiement) : « Can third party app be installed to production version? »
+  Réponse Feitian : envoyer l'APK à Feitian pour signature et préinstallation,
+  ou le déployer via la plateforme STORM, ou obtenir une clé de signature.
+  Le fournisseur peut aussi avoir mis un mot de passe sur les Paramètres.
+
+Autrement dit, si le F20 vient d'un prestataire de paiement, c'est lui qui
+doit installer Firefox (ou n'importe quelle appli) via STORM. Demander
+« pouvez-vous déployer un navigateur, Firefox ou Chrome, sur mon F20 via
+STORM, pour utiliser ma caisse Hiboutik ». Certains prestataires ont déjà un
+navigateur dans leur catalogue d'applications.
+
+Feitian mentionne aussi le débogage par réseau (`adb connect <IP du F20>`)
+quand le port USB est occupé, mais il faut de toute façon que le débogage
+soit activé sur le terminal.
+
 ## À savoir
 
 - **Paiement CB** : Hiboutik dans le navigateur ne déclenche pas le paiement
