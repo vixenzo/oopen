@@ -115,6 +115,39 @@ Feitian mentionne aussi le débogage par réseau (`adb connect <IP du F20>`)
 quand le port USB est occupé, mais il faut de toute façon que le débogage
 soit activé sur le terminal.
 
+## Si le F20 reste verrouillé : autres solutions
+
+**1. Inverser les rôles (marche tout de suite, rien à installer sur le F20)**
+
+Hiboutik tourne sur le téléphone Android (appli gratuite « Hiboutik logiciel
+de caisse » sur le Play Store), une tablette ou un PC. Le F20 sert uniquement
+à encaisser la carte : on lit le total dans Hiboutik, on le tape sur le F20.
+C'est exactement le mode de fonctionnement que Hiboutik décrit avec Yavin,
+SumUp ou Payplug : la caisse sur un appareil, le TPE à côté.
+
+**2. Lien automatique caisse → F20 selon l'appli de paiement du F20**
+
+Regarder quelle appli de paiement est installée sur le F20 (Yavin, Payplug,
+SumUp, Viva, banque...). Si ce prestataire est dans `Paramètres` > `Apps`
+d'Hiboutik (Yavin, SumUp, Payplug, Pax/Nepting...), l'activer avec les
+identifiants du terminal : le montant part alors tout seul d'Hiboutik vers le
+F20, sans navigateur sur le F20.
+
+**3. Demander au prestataire de pousser un navigateur via STORM**
+
+Seule façon d'avoir Hiboutik affiché sur l'écran du F20 lui-même.
+
+**4. Changer de terminal**
+
+Des revendeurs (ex. e-monetique.com) vendent des TPE avec l'intégration
+Hiboutik déjà prête, et les TPE Yavin ou SumUp s'intègrent nativement.
+
+**5. Bricolage, non fiable** : sur un Android verrouillé, un Wi-Fi avec
+portail captif ouvre un mini-navigateur (l'écran de connexion Wi-Fi) depuis
+lequel on peut suivre un lien vers Hiboutik. Ça se referme dès que le réseau
+est validé et ça demande un routeur configuré exprès. À oublier pour une
+caisse au quotidien.
+
 ## À savoir
 
 - **Paiement CB** : Hiboutik dans le navigateur ne déclenche pas le paiement
